@@ -131,7 +131,7 @@ export function DocumentUploadDialog({
   if (!mounted) {
     return (
       trigger || (
-        <Button>
+        <Button className="md:w-2">
           <Upload className="h-4 w-4 mr-2" />
           Upload Document
         </Button>
