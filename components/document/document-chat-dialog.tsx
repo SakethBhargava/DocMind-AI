@@ -98,7 +98,7 @@ export function DocumentChatDialog({ document }: { document: Document }) {
       <DialogTrigger asChild>
         <Button variant="outline" size="sm" className="gap-2">
           <MessageSquare className="h-4 w-4 text-blue-600" />
-          Chat
+          Ask AI
         </Button>
       </DialogTrigger>
 
