@@ -144,7 +144,7 @@ export function DocumentUploadDialog({
       <DialogTrigger asChild>
         {trigger || (
           <Button>
-            <Upload className="h-4 w-4 mr-2" />
+            <Upload className="h-4 w-4 md:w-2 mr-2" />
             Upload Document
           </Button>
         )}
